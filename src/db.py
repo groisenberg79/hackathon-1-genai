@@ -28,6 +28,17 @@ def run_select_one(sql: str, params=None):
         cur.close()
         conn.close()
 
+def run_select_all(sql: str, params=None):
+    conn = get_connection()
+    cur = conn.cursor()
+    try:
+        cur.execute(sql, params)
+        rows = cur.fetchall()
+        return rows
+    finally:
+        cur.close()
+        conn.close()
+
 def run_execute(sql: str, params=None):
     """
     Run an INSERT/UPDATE/DELETE (no returned rows).
