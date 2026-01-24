@@ -1,4 +1,7 @@
 # db.py
+# Uses .env variables: DB_NAME, DB_USER, DB_PASSWORD, DB_HOST, DB_PORT
+# Do not use DATABASE_URL in this project.
+
 import os
 from dotenv import load_dotenv
 import psycopg2
