@@ -1,8 +1,8 @@
 from loans import checkout_book, checkin_copy
 from db import run_select_one, run_execute
 
-patron_id = 3  # use an existing patron_id from your earlier test output
-book_id = 4    # use an existing book_id from your earlier test output
+patron_id = 3 
+book_id = 4    
 
 checkout_result = checkout_book(patron_id, book_id)
 print("Checkout:", checkout_result)
@@ -18,7 +18,6 @@ if checkout_result is None:
     checkout_result = checkout_book(patron_id, book_id)
     print("Checkout (after creating copy):", checkout_result)
 
-# If we still couldn't checkout, stop the test.
 if checkout_result is None:
     print("Still no available copy after creating one (unexpected).")
 else:

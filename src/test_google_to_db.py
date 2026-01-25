@@ -4,7 +4,7 @@ from books import upsert_book
 def normalize_published_date(raw: str | None) -> str:
     """
     Google Books can return: YYYY, YYYY-MM, or YYYY-MM-DD.
-    Your DB needs a DATE, so we normalize:
+    The DB needs a DATE, so we normalize:
       YYYY      -> YYYY-01-01
       YYYY-MM   -> YYYY-MM-01
       YYYY-MM-DD-> YYYY-MM-DD
@@ -22,7 +22,7 @@ def normalize_published_date(raw: str | None) -> str:
 
 results = search_google_books("The Pragmatic Programmer", max_results=3)
 
-# pick the first result (you can change index 0/1/2)
+# pick the first result
 r = results[0]
 
 book_id = upsert_book(

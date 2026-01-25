@@ -1,4 +1,3 @@
-# src/test_patrons_views.py
 from db import run_select_one, run_execute
 from patrons import (
     get_patron_by_email,

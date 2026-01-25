@@ -1,11 +1,7 @@
-# src/test_patrons.py
 from patrons import get_patron_by_email, create_patron
 
 
 def main():
-    # Use a dummy email that you don't mind living in your local DB.
-    # If you want the script to be re-runnable without errors, change this email
-    # each time, or add cleanup logic later.
     email = "test.patron@example.com"
     first = "Test"
     last = "Patron"

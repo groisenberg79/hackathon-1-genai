@@ -1,6 +1,3 @@
-
-
-# src/books.py
 from __future__ import annotations
 
 from typing import Iterable, List, Optional, Sequence, Tuple, Dict, Any
@@ -215,7 +212,7 @@ def _get_or_create_author_id(full_name: str) -> int:
 def upsert_book(
     *,
     title: str,
-    publication_date: str,  # 'YYYY-MM-DD' (or a date object you stringify)
+    publication_date: str,  # 'YYYY-MM-DD' (or a strigified date object)
     publisher_name: str,
     isbn: Optional[str] = None,
     google_volume_id: Optional[str] = None,
