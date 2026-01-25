@@ -82,13 +82,13 @@ Only selected books are stored locally, identified by `google_volume_id`, ensuri
 ## Project Structure
 
 src/
-├── main.py            # CLI entry point (patron / librarian modes)
-├── db.py              # Database connection and query helpers
-├── books.py           # Book catalog logic
-├── patrons.py         # Patron-related queries
-├── loans.py           # Lending / returning logic
-├── reviews.py         # Reviews and ratings
-├── google_books.py    # Google Books API wrapper
+├── main.py
+├── db.py
+├── books.py
+├── patrons.py
+├── loans.py
+├── reviews.py
+└── google_books.py
 
 ---
 
