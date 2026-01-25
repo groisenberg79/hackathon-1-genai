@@ -102,7 +102,8 @@ source .venv/bin/activate
 ```
 ### 2. Install dependencies
 
-```pip install psycopg2-binary requests python-dotenv
+```
+pip install psycopg2-binary requests python-dotenv
 ```
 
 ### 3. Create a .env file
@@ -122,7 +123,8 @@ Run the provided `schema.sql` file against your PostgreSQL database
 
 ### 5. Run the application
 
-```python src/main.py
+```
+python src/main.py
 ```
 ## Scope and Limitations
 
